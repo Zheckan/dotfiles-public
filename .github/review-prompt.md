@@ -30,7 +30,7 @@ files, or unexpected deletions. Everything else is normal backup behavior.
 - `apps/ai-tools/` — Claude, Codex, Gemini, OpenCode configs
 - `apps/multiviewer/` — F1 MultiViewer display layouts and settings
 - `apps/raycast/` — Raycast settings export (`Raycast.rayconfig`, binary, password-protected)
-- `apps/terminal/` — Ghostty terminal config
+- `apps/terminal/` — Ghostty and Rex terminal configs
 - `cli/shell/` — Zsh, Oh My Zsh, aliases, .zshrc
 - `cli/git/` — .gitconfig, .gitignore_global
 - `cli/ssh/` — SSH config (no private keys)
